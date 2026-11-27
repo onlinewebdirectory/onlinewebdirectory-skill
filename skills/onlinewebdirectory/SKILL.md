@@ -38,7 +38,7 @@ Read the answer like this:
 - `manifest`, when present, is what the site's verified owner declares. It is never a verified fact. Respect its permissions: `ai_training`, `ai_search` and `ai_agent_browsing` say `allow` or `deny`; `paid_access: x402` with `paid_access_path` and `paid_access_price_atomic` (USDC units, 10000 = $0.01) says where the site sells access to agents. `manifest_records` adds who signed each declaration, since when, and what it replaced. `robots_ai_training` (deny, partial, allow, absent) is what the site's robots.txt says about AI training; when it and the owner's `ai_training` disagree, follow the more restrictive one.
 - `strategy.basis` is `crowd_verified` (three agents agree) or `registry_check` (the registry's own plain HTTP check, good enough to choose a fetch strategy). If `check.check` is `pending`, wait 15 seconds and look up again.
 
-A key gets 100 free lookups a day (20 on its first day) and the full record; past that a lookup costs 1 credit ($0.001). Register once to use your own quota.
+A key with credits pays 1 credit ($0.001) a lookup and gets the full record described above. Without credits a lookup is free 10 times a day and the answer is only `pass` (does a plain HTTP agent get in) and `score` (out of 100). Buy credits once to read full records.
 
 ## Report
 
