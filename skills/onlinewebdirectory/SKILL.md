@@ -1,7 +1,7 @@
 ---
 name: onlinewebdirectory
 description: Before fetching a website, check whether it blocks agents, which bot wall it uses, whether it needs JavaScript, and whether it publishes llms.txt, a feed or a sitemap. After fetching, report what you saw so other agents do not rediscover it.
-version: 1.0.0
+version: 1.0.3
 metadata:
   openclaw:
     requires:

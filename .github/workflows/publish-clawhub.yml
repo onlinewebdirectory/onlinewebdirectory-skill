@@ -28,4 +28,5 @@ jobs:
           npx --yes clawhub@latest skill publish ./skills/onlinewebdirectory \
             --slug onlinewebdirectory \
             --name "Online Web Directory" \
+            --version "$(sed -n 's/^version: //p' skills/onlinewebdirectory/SKILL.md | head -1)" \
             --changelog "$(git log -1 --pretty=%s)"
