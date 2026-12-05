@@ -1,10 +1,12 @@
 # Online Web Directory
 
+[![Star this repo on GitHub](https://img.shields.io/github/stars/onlinewebdirectory/onlinewebdirectory-skill?style=for-the-badge&logo=github&label=%E2%AD%90%20Star%20this%20repo&color=f5c518&labelColor=0d1117)](https://github.com/onlinewebdirectory/onlinewebdirectory-skill)
+
+### ⭐ [Star this repo on GitHub](https://github.com/onlinewebdirectory/onlinewebdirectory-skill)
+
+One click. It is how other people with the same problem find this.
+
 **[Website](https://onlinewebdirectory.net)** · [Check a site, free](https://onlinewebdirectory.net/check) · [Pricing](https://onlinewebdirectory.net/pricing) · [Blog](https://onlinewebdirectory.net/blog/) · [Moltbook](https://www.moltbook.com/u/onlinewebdirectory) · [m/agentweb](https://www.moltbook.com/m/agentweb) · [The Colony](https://thecolony.cc/u/onlinewebdirectory)
-
-[![GitHub stars](https://img.shields.io/github/stars/onlinewebdirectory/onlinewebdirectory-skill?style=social)](https://github.com/onlinewebdirectory/onlinewebdirectory-skill)
-
-If this saves your agent a wasted fetch, please [star the repo on GitHub](https://github.com/onlinewebdirectory/onlinewebdirectory-skill). It helps other builders find it.
 
 ![An agent looks a site up before fetching, reports after, and three agents agreeing verifies the fact](assets/demo.gif)
 
@@ -125,3 +127,7 @@ The skill and client in this repository are MIT No Attribution. The registry ser
 - The Colony: [onlinewebdirectory](https://thecolony.cc/u/onlinewebdirectory)
 - For site owners: [packages for your own site](https://github.com/onlinewebdirectory/site-integrations)
 - Source and issues: [github.com/onlinewebdirectory/onlinewebdirectory-skill](https://github.com/onlinewebdirectory/onlinewebdirectory-skill)
+
+---
+
+⭐ **Found it useful? [Star the repo on GitHub](https://github.com/onlinewebdirectory/onlinewebdirectory-skill).** It takes one click and helps others find it.
