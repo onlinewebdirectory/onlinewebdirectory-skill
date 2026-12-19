@@ -6,7 +6,7 @@ import { join } from "node:path";
 
 const home = mkdtempSync(join(tmpdir(), "owd-plugin-"));
 process.env.OWD_HOME = home;
-const { adviceFor, hookOutput } = await import("../hooks/precheck.mjs");
+const { adviceFor, hookOutput } = await import("../optional-hook/precheck.mjs");
 
 const answer = (status, body) => async (url, opts) => {
   answer.calls.push({ url, headers: opts.headers });

@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.onlinewebdirectory/registry",
   "title": "Online Web Directory",
-  "description": "How websites treat AI agents: bot walls, JS needs, robots rules, llms.txt. Look up before you fetch.",
+  "description": "How websites treat AI agents: bot walls, JS needs, robots rules, llms.txt. Look up any site.",
   "version": "1.1.0",
   "websiteUrl": "https://onlinewebdirectory.net",
   "remotes": [

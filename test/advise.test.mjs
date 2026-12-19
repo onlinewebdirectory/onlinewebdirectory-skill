@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { hostOf, advise } from "../hooks/precheck.mjs";
+import { hostOf, advise } from "../optional-hook/precheck.mjs";
 
 test("hostOf keeps public hostnames and skips private or local targets", () => {
   assert.equal(hostOf("https://WWW.Example.com:8443/a?b=c"), "www.example.com");
